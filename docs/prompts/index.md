@@ -10,13 +10,15 @@ Note that the prompts provided here have not been extensively battle-tested or r
 :maxdepth: 1
 
 add-metadata-descriptions
-cleanup-spellcheck
-doc-planning
-linkcheck-optimization
-premade-metaprompt
-semantic-markup-conversion-prompt
+arrange-homepage
+clean-up-spelling-exceptions
+convert-to-semantic-markup
+generate-agent-prompts
+optimize-linkcheck
+plan-documentation
+review-landing-pages
+set-up-google-analytics
 upgrade-the-starter-pack
-docs-homepage-pattern
 ```
 
 
